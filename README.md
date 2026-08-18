@@ -32,4 +32,4 @@ Distance is: 7.07
 5. If you worked with a partner or group, how did your team divide the work?
 - I worked individually and completed both the code cleanup and ⁠README.md⁠ file myself. But if I worked with a partner one person will clean up the Python code and spacing, while another will create the ⁠README.md⁠ file.
 6. What is the link to your GitHub repository?
-- 
+- https://github.com/sjsmariz31-ops/sjsmariz.SamplePythonActivities
