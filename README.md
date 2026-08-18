@@ -1,1 +1,1 @@
-# sjsmariz.SamplePythonActivities
+# SamplePythonActivities
